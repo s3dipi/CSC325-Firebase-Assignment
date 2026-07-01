@@ -1,0 +1,83 @@
+.root {
+    -fx-font-family: Arial;
+    -fx-background-color: white;
+}
+
+.menu-bar {
+    -fx-background-color: #8b4a00;
+    -fx-pref-height: 28px;
+}
+
+.menu-bar > .container > .menu-button > .label {
+    -fx-text-fill: white;
+}
+
+.menu:showing,
+.menu:hover {
+    -fx-background-color: #bf812c;
+}
+
+.context-menu {
+    -fx-background-color: white;
+}
+
+.menu-item .label {
+    -fx-text-fill: black;
+}
+
+.menu-item:focused,
+.menu-item:hover {
+    -fx-background-color: #bf812c;
+}
+
+.menu-item:focused .label,
+.menu-item:hover .label {
+    -fx-text-fill: white;
+}
+.title-label {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8b4a00;
+}
+
+.subtitle-label {
+    -fx-font-size: 22px;
+    -fx-text-fill: #5f3300;
+}
+
+.text-field,
+.password-field {
+    -fx-pref-width: 250px;
+    -fx-pref-height: 34px;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+}
+
+.button {
+    -fx-background-color: #bf812c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-pref-height: 38px;
+}
+
+.button:hover {
+    -fx-background-color: #8b4a00;
+}
+
+.table-view {
+    -fx-border-color: #bf812c;
+}
+
+.table-view .column-header {
+    -fx-background-color: #8b4a00;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #f4d19b;
+}

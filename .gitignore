@@ -1,0 +1,5 @@
+target/
+.idea/
+src/main/resources/files/key.json
+*.class
+.DS_Store

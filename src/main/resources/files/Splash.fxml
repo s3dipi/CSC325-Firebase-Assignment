@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane stylesheets="@style.css"
+            xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.csc325_firebase_webview_auth.view.SplashController">
+    <Label
+            layoutX="280.0"
+            layoutY="230.0"
+            text="Module 06 Assignment"
+            style="-fx-font-size: 30px; -fx-font-weight: bold;" />
+
+    <Label
+            layoutX="360.0"
+            layoutY="290.0"
+            text="Loading in 3 seconds..." />
+
+</AnchorPane>

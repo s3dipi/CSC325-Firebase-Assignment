@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="650.0"
+            prefWidth="900.0"
+            stylesheets="@style.css"
+            xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.csc325_firebase_webview_auth.view.AccessFBView">
+
+    <children>
+
+        <MenuBar prefWidth="900.0">
+            <menus>
+
+                <Menu text="File">
+                    <items>
+                        <MenuItem text="Login" onAction="#goToLogin"/>
+                        <MenuItem text="Register" onAction="#goToRegister"/>
+                        <MenuItem text="Main" onAction="#goToMain"/>
+                        <SeparatorMenuItem/>
+                        <MenuItem text="Close" onAction="#closeProgram"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Help">
+                    <items>
+                        <MenuItem text="About" onAction="#showAbout"/>
+                    </items>
+                </Menu>
+
+            </menus>
+        </MenuBar>
+
+        <VBox alignment="TOP_CENTER"
+              spacing="15.0"
+              AnchorPane.topAnchor="50.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0">
+
+            <Label text="Module 06 Assignment"
+                   style="-fx-font-size:22px; -fx-font-weight:bold;"/>
+
+            <TextField fx:id="nameField"
+                       maxWidth="220.0"
+                       promptText="Name"/>
+
+            <TextField fx:id="majorField"
+                       maxWidth="220.0"
+                       promptText="Major"/>
+
+            <TextField fx:id="ageField"
+                       maxWidth="220.0"
+                       promptText="Age"/>
+
+            <HBox alignment="CENTER"
+                  spacing="20.0">
+
+                <Button fx:id="readButton"
+                        prefWidth="100.0"
+                        text="Read"
+                        onAction="#readRecord"/>
+
+                <Button fx:id="writeButton"
+                        prefWidth="100.0"
+                        text="Write"
+                        onAction="#addRecord"/>
+
+                <Button prefWidth="140.0"
+                        text="Upload Picture"
+                        onAction="#switchToSecondary"/>
+
+            </HBox>
+
+            <TableView fx:id="tableView"
+                       prefWidth="735.0"
+                       maxWidth="735.0"
+                       prefHeight="400.0">
+
+                <columns>
+                    <TableColumn fx:id="nameColumn"
+                                 prefWidth="245.0"
+                                 text="Name"/>
+
+                    <TableColumn fx:id="majorColumn"
+                                 prefWidth="245.0"
+                                 text="Major"/>
+
+                    <TableColumn fx:id="ageColumn"
+                                 prefWidth="245.0"
+                                 text="Age"/>
+                </columns>
+
+            </TableView>
+
+        </VBox>
+
+        <ImageView fx:id="profileImageView"
+                   fitHeight="120.0"
+                   fitWidth="120.0"
+                   layoutX="80.0"
+                   layoutY="110.0"
+                   preserveRatio="true"
+                   pickOnBounds="true"/>
+
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="650.0" prefWidth="900.0"
+            stylesheets="@style.css"
+            xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.csc325_firebase_webview_auth.view.RegisterController">
+
+    <VBox alignment="CENTER" spacing="22.0"
+          prefHeight="650.0" prefWidth="900.0">
+
+        <Label text="Module 06 Assignment"
+               style="-fx-font-size: 30px; -fx-font-weight: bold;" />
+
+        <Label text="Register"
+               style="-fx-font-size: 22px;" />
+
+        <TextField fx:id="firstNameField"
+                   prefWidth="250.0"
+                   maxWidth="250.0"
+                   promptText="First Name" />
+
+        <TextField fx:id="lastNameField"
+                   prefWidth="250.0"
+                   maxWidth="250.0"
+                   promptText="Last Name" />
+
+        <TextField fx:id="emailField"
+                   prefWidth="250.0"
+                   maxWidth="250.0"
+                   promptText="Email" />
+
+        <PasswordField fx:id="passwordField"
+                       prefWidth="250.0"
+                       maxWidth="250.0"
+                       promptText="Password" />
+
+        <PasswordField fx:id="confirmPasswordField"
+                       prefWidth="250.0"
+                       maxWidth="250.0"
+                       promptText="Confirm Password" />
+        <Button text="Register"
+                prefWidth="150.0"
+                onAction="#registerButtonClicked" />
+
+        <Button text="Back"
+                prefWidth="150.0"
+                onAction="#backButtonClicked" />
+
+    </VBox>
+
+</AnchorPane>
